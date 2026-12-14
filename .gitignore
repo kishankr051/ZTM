@@ -1,0 +1,30 @@
+﻿# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Environment
+.env
+
+# Large training data
+ml/data/labeled_urls_raw.csv
+ml/data/iscx_urls.csv
+ml/data/features_labeled.csv
+
+# Runtime files
+logs/captured_requests.jsonl
+logs/whois_cache.json
+logs/ztm.db
+logs/custom_lists.json
+
+# Node
+node_modules/
+dashboard/dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# models/*.pkl are INCLUDED — needed for deployment

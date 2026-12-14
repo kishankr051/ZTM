@@ -1,0 +1,1 @@
+{"timestamp": "2026-03-21T07:30:02.095817Z", "f1_old": 0.8403, "f1_new": 0.8338, "auc_new": 0.9178, "delta_f1": -0.0065, "training_samples": 202628, "feedback_samples": 0, "deployed": true}
